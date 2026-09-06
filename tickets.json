@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1001,
+        "title": "Wi-Fi not working",
+        "description": "Laptop cannot connect to office Wi-Fi",
+        "category": "Network",
+        "priority": "Medium",
+        "status": "Open",
+        "technician": "Unassigned",
+        "created_at": "2026-09-06 20:01:37"
+    }
+]
